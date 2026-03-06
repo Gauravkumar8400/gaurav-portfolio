@@ -1,0 +1,926 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaurav Kumar | Frontend Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Gaurav Kumar, Frontend Developer focused on responsive websites, UI systems, and performance-first web experiences."
+    />
+    <meta property="og:title" content="Gaurav Kumar | Frontend Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore projects, skills, and contact details of Gaurav Kumar."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="logo.png" />
+    <meta property="og:url" content="./" />
+    <meta name="theme-color" content="#6366f1" />
+    <link rel="canonical" href="./" />
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Gaurav Kumar",
+        "jobTitle": "Frontend Developer",
+        "email": "gauravraj17062000@gmail.com",
+        "telephone": "+91-8400741446",
+        "url": "./"
+      }
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Floating gradient background (removed for cleaner professional look) -->
+    <!-- background orbs hidden -->
+
+    <!-- Page wrapper -->
+    <div class="page">
+      <!-- ================= HEADER ================= -->
+      <header class="header" id="top">
+        <div class="header__logo">
+          <div class="logo-mark">
+            <img
+              src="logo.png"
+              alt="Gaurav Kumar logo"
+              class="logo-mark__img"
+              loading="eager"
+              decoding="async"
+            />
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">Gaurav Kumar</span>
+            <span class="logo-tag">Portfolio</span>
+          </div>
+        </div>
+
+        <nav class="nav" id="primary-nav" aria-label="Primary">
+          <a href="#hero" class="nav__link">Home</a>
+          <a href="#about" class="nav__link">About</a>
+          <a href="#skills" class="nav__link">Skills</a>
+          <a href="#education" class="nav__link">Education</a>
+          <a href="#achievements" class="nav__link">Achievements</a>
+          <a href="#projects" class="nav__link">Projects</a>
+          <a href="#contact" class="nav__link">Contact</a>
+        </nav>
+
+        <div class="header__cta">
+          <button class="btn btn--outline" id="toggle-theme-btn" aria-label="Toggle dark and light theme">
+            Dark / Light
+          </button>
+          <a href="#contact" class="btn btn--primary">
+            Hire Me
+          </a>
+        </div>
+
+        <button class="header__menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+
+      <!-- ================= HERO ================= -->
+      <main id="main-content">
+        <section class="hero" id="hero">
+          <div class="hero__content">
+            <p class="hero__eyebrow">Namaste, I'm</p>
+            <h1 class="hero__title">
+              Gaurav <span class="hero__title-accent">Kumar</span>
+            </h1>
+            <p class="hero__subtitle">
+              A
+              <span class="typed-text" id="typed-text"></span>
+              <span class="typed-cursor">|</span>
+            </p>
+            <p class="hero__description">
+              I design and build bold, modern and high-performance websites with
+              smooth animations, micro-interactions and a strong focus on user
+              experience.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#projects" class="btn btn--primary">
+                View Projects
+              </a>
+              <a href="#contact" class="btn btn--ghost">
+                Let's Work Together
+              </a>
+              <a href="cv.pdf" download="Gaurav_Kumar_CV.pdf" class="btn btn--outline">
+                Download CV &#8595;
+              </a>
+            </div>
+            <div class="hero__meta">
+              <div class="meta-item">
+                <span class="meta-label">Live Visitor Time</span>
+                <span class="meta-value" id="live-time">--:--:--</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Visits on this device</span>
+                <span class="meta-value" id="visit-count">1</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Current Status</span>
+                <span class="meta-value meta-value--pill" id="live-status">
+                  Online
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero-photo-wrapper">
+              <div class="hero-photo tilt">
+                <img
+                  class="hero-photo__img"
+                  src="vecteezy_businessman-in-blue-suit-holding-a-folder_52349430.png"
+                  alt="Gaurav Kumar in a blue suit holding a folder"
+                  loading="eager"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+                <div class="hero-photo__reflection-bg"></div>
+              </div>
+            </div>
+            
+            <div class="hero-card tilt" data-tilt>
+              <div class="hero-card__glow"></div>
+              <div class="hero-card__inner">
+                <div class="hero-card__badge">Available for Freelance</div>
+                <div class="hero-card__avatar">
+                  <div class="avatar-circle">
+                    <span>GK</span>
+                  </div>
+                </div>
+                <div class="hero-card__info">
+                  <h2>Gaurav Kumar</h2>
+                  <p>Frontend Developer & UI Designer</p>
+                </div>
+                <div class="hero-card__stats">
+                  <div>
+                    <span class="stat-value">3+</span>
+                    <span class="stat-label">Years Experience</span>
+                  </div>
+                  <div>
+                    <span class="stat-value">20+</span>
+                    <span class="stat-label">Projects</span>
+                  </div>
+                  <div>
+                    <span class="stat-value">100%</span>
+                    <span class="stat-label">Client Focus</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+        <section class="section" id="about">
+          <div class="section__header">
+            <h2 class="section__title">About <span>Me</span></h2>
+            <p class="section__subtitle">
+              A quick intro about who I am and how I work.
+            </p>
+          </div>
+
+          <div class="about">
+            <div class="about__text">
+              <p>
+                Hi, I'm <strong>Gaurav Kumar</strong>, a passionate frontend
+                developer who loves building clean, interactive and high-impact
+                digital experiences. From landing pages to complete product
+                dashboards, I focus on performance, accessibility and
+                modern design.
+              </p>
+              <p>
+                I work with the latest web technologies and trends - smooth
+                scroll, glassmorphism, micro-animations and responsive layouts -
+                to make sure every visitor feels the experience is premium and
+                memorable.
+              </p>
+
+              <div class="about__highlights">
+                <div class="chip">Pixel-perfect UI</div>
+                <div class="chip">Clean Code</div>
+                <div class="chip">Responsive Design</div>
+                <div class="chip">Animation Lover</div>
+              </div>
+            </div>
+            <div class="about__info-grid">
+              <div class="info-card reveal">
+                <span class="info-label">Name</span>
+                <span class="info-value">Gaurav Kumar</span>
+              </div>
+              <div class="info-card reveal">
+                <span class="info-label">Role</span>
+                <span class="info-value">Frontend Developer</span>
+              </div>
+              <div class="info-card reveal">
+                <span class="info-label">Location</span>
+                <span class="info-value">India</span>
+              </div>
+              <div class="info-card reveal">
+                <span class="info-label">Freelance</span>
+                <span class="info-value info-value--accent">Available</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+        <section class="section" id="skills">
+          <div class="section__header">
+            <h2 class="section__title">My <span>Skills</span></h2>
+            <p class="section__subtitle">
+              Tools and technologies I use to bring ideas to life.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <div class="skill-card__header">
+                <span class="skill-name">Java Basics</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="75"></div>
+              </div>
+              <p class="skill-card__tags">OOP, Collections, Fundamentals</p>
+              <div class="skill-card__description">
+                <p>Strong foundation in Java programming with understanding of Object-Oriented Programming principles, Java Collections, and core language fundamentals.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-card__header">
+                <span class="skill-name">Python Advanced</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="88"></div>
+              </div>
+              <p class="skill-card__tags">Automation, Data Processing, Libraries</p>
+              <div class="skill-card__description">
+                <p>Advanced proficiency in Python with expertise in automation scripts, data processing, and working with popular libraries for efficient development.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-card__header">
+                <span class="skill-name">Android Development</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="85"></div>
+              </div>
+              <p class="skill-card__tags">Kotlin/Java, Android Studio, UI/UX</p>
+              <div class="skill-card__description">
+                <p>Proficient in Android app development with hands-on experience in building responsive mobile applications using Android Studio and modern development practices.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal skill-card--hidden">
+              <div class="skill-card__header">
+                <span class="skill-name">C & C++</span>
+                <span class="skill-percent">78%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="78"></div>
+              </div>
+              <p class="skill-card__tags">Memory Management, OOP, Algorithms</p>
+              <div class="skill-card__description">
+                <p>Solid understanding of C and C++ with knowledge of memory management, object-oriented programming, and algorithm implementation.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal skill-card--hidden">
+              <div class="skill-card__header">
+                <span class="skill-name">HTML</span>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="95"></div>
+              </div>
+              <p class="skill-card__tags">Semantic HTML5, Accessibility, Forms</p>
+              <div class="skill-card__description">
+                <p>Expert-level proficiency in HTML5 with strong focus on semantic markup, web accessibility standards, and creating well-structured web documents.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal skill-card--hidden">
+              <div class="skill-card__header">
+                <span class="skill-name">CSS</span>
+                <span class="skill-percent">93%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="93"></div>
+              </div>
+              <p class="skill-card__tags">Flexbox, Grid, Animations, Responsive</p>
+              <div class="skill-card__description">
+                <p>Expert in modern CSS with mastery of Flexbox, CSS Grid, animations, and creating fully responsive designs that work across all devices.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal skill-card--hidden">
+              <div class="skill-card__header">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="92"></div>
+              </div>
+              <p class="skill-card__tags">ES6+, DOM, API Integration, Events</p>
+              <div class="skill-card__description">
+                <p>Expert in vanilla JavaScript with proficiency in ES6+ features, DOM manipulation, API integration, and event handling for interactive web applications.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal skill-card--hidden">
+              <div class="skill-card__header">
+                <span class="skill-name">React JS</span>
+                <span class="skill-percent">89%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="89"></div>
+              </div>
+              <p class="skill-card__tags">Components, Hooks, State Management</p>
+              <div class="skill-card__description">
+                <p>Advanced React expertise with strong knowledge of components, React Hooks, state management patterns, and building scalable modern web applications.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal skill-card--hidden">
+              <div class="skill-card__header">
+                <span class="skill-name">MySQL</span>
+                <span class="skill-percent">84%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="84"></div>
+              </div>
+              <p class="skill-card__tags">Queries, Database Design, Optimization</p>
+              <div class="skill-card__description">
+                <p>Advanced MySQL knowledge with expertise in SQL queries, database design, indexing, and optimization for efficient data management and retrieval.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal skill-card--hidden">
+              <div class="skill-card__header">
+                <span class="skill-name">DSA</span>
+                <span class="skill-percent">87%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="87"></div>
+              </div>
+              <p class="skill-card__tags">Arrays, Trees, Graphs, Sorting</p>
+              <div class="skill-card__description">
+                <p>Strong grasp of Data Structures and Algorithms with expertise in arrays, linked lists, trees, graphs, and various sorting/searching algorithms.</p>
+              </div>
+            </div>
+
+            <div class="skill-card reveal skill-card--hidden">
+              <div class="skill-card__header">
+                <span class="skill-name">Networking</span>
+                <span class="skill-percent">76%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__fill" data-skill-percent="76"></div>
+              </div>
+              <p class="skill-card__tags">TCP/IP, HTTP, DNS, Network Basics</p>
+              <div class="skill-card__description">
+                <p>Solid understanding of networking fundamentals including TCP/IP protocols, HTTP/HTTPS, DNS, and network communication for web applications.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-toggle-container">
+            <button class="btn btn--outline" id="skills-toggle-btn">Show More Skills</button>
+          </div>
+        </section>
+
+        <!-- ================= EDUCATION ================= -->
+        <section class="section" id="education">
+          <div class="section__header">
+            <h2 class="section__title">Education</h2>
+            <p class="section__subtitle">
+              Academic milestones with dummy marks for reference.
+            </p>
+          </div>
+
+          <div class="education-grid">
+            <div class="education-card reveal">
+              <div class="education-card__header">
+                <h3 class="education-card__title">High School</h3>
+                <span class="education-card__year">2016 - 2018</span>
+              </div>
+              <p class="education-card__institution">XYZ High School</p>
+              <p class="education-card__description">
+                Completed with 85% marks in Science stream.
+              </p>
+            </div>
+
+            <div class="education-card reveal">
+              <div class="education-card__header">
+                <h3 class="education-card__title">Intermediate</h3>
+                <span class="education-card__year">2018 - 2020</span>
+              </div>
+              <p class="education-card__institution">ABC Intermediate College</p>
+              <p class="education-card__description">
+                Secured 88% marks in PCM.
+              </p>
+            </div>
+
+            <div class="education-card reveal">
+              <div class="education-card__header">
+                <h3 class="education-card__title">Bachelor's Degree (B.Sc.)</h3>
+                <span class="education-card__year">2020 - 2024</span>
+              </div>
+              <p class="education-card__institution">University Name</p>
+              <p class="education-card__description">
+                Graduated with 92% marks, majoring in Computer Science.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= ACHIEVEMENTS ================= -->
+        <section class="section" id="achievements">
+          <div class="section__header">
+            <h2 class="section__title">Achievements</h2>
+            <p class="section__subtitle">
+              Certifications and courses I have completed.
+            </p>
+          </div>
+
+          <div class="education-grid">
+            <div class="achievement-card reveal">
+              <div class="achievement-card__preview cert-preview cert-preview--adca">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">ADCA</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#127891;</div>
+              <h3 class="achievement-card__title">ADCA Certification</h3>
+              <p class="achievement-card__description">
+                Completed ADCA course demonstrating proficiency in computer applications.
+              </p>
+            </div>
+
+            <div class="achievement-card reveal">
+              <div class="achievement-card__preview cert-preview cert-preview--canva">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">Canva Expert</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#9997;&#65039;</div>
+              <h3 class="achievement-card__title">Canva Expert</h3>
+              <p class="achievement-card__description">
+                Earned Canva Expert certification for advanced graphic design skills.
+              </p>
+            </div>
+
+            <div class="achievement-card reveal">
+              <div class="achievement-card__preview cert-preview cert-preview--figma">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">Figma Design</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#127912;</div>
+              <h3 class="achievement-card__title">Figma Certified</h3>
+              <p class="achievement-card__description">
+                Recognized for proficiency in UI/UX design using Figma.
+              </p>
+            </div>
+
+            <div class="achievement-card reveal">
+              <div class="achievement-card__preview cert-preview cert-preview--ccc">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">CCC</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#128187;</div>
+              <h3 class="achievement-card__title">CCC Certification</h3>
+              <p class="achievement-card__description">
+                Completed Course on Computer Concepts (CCC) certification.
+              </p>
+            </div>
+
+            <div class="achievement-card reveal">
+              <div class="achievement-card__preview cert-preview cert-preview--tally">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">Tally ERP</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#128202;</div>
+              <h3 class="achievement-card__title">Tally Certification</h3>
+              <p class="achievement-card__description">
+                Certified in Tally ERP for accounting and bookkeeping.
+              </p>
+            </div>
+
+            <div class="achievement-card reveal">
+              <div class="achievement-card__preview cert-preview cert-preview--python">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">Python Programming</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#128013;</div>
+              <h3 class="achievement-card__title">Python Certification</h3>
+              <p class="achievement-card__description">
+                Advanced Python programming and development certified course.
+              </p>
+            </div>
+
+            <!-- Hidden achievements - shown on "Show More" click -->
+            <div class="achievement-card reveal achievement-card--hidden">
+              <div class="achievement-card__preview cert-preview cert-preview--web">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">Web Development</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#127760;</div>
+              <h3 class="achievement-card__title">Web Development Bootcamp</h3>
+              <p class="achievement-card__description">
+                Comprehensive full-stack web development training and certification.
+              </p>
+            </div>
+
+            <div class="achievement-card reveal achievement-card--hidden">
+              <div class="achievement-card__preview cert-preview cert-preview--marketing">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">Digital Marketing</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#128241;</div>
+              <h3 class="achievement-card__title">Digital Marketing Pro</h3>
+              <p class="achievement-card__description">
+                Certified in digital marketing strategies and social media management.
+              </p>
+            </div>
+
+            <div class="achievement-card reveal achievement-card--hidden">
+              <div class="achievement-card__preview cert-preview cert-preview--ui">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">UI/UX Design</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#10024;</div>
+              <h3 class="achievement-card__title">UI/UX Design Specialist</h3>
+              <p class="achievement-card__description">
+                Advanced user interface and experience design certification.
+              </p>
+            </div>
+
+            <div class="achievement-card reveal achievement-card--hidden">
+              <div class="achievement-card__preview cert-preview cert-preview--seo">
+                <div class="cert-preview__inner">
+                  <div class="cert-preview__border"></div>
+                  <div class="cert-preview__content">
+                    <p class="cert-preview__label">Certificate of Completion</p>
+                    <p class="cert-preview__name">SEO Mastery</p>
+                    <p class="cert-preview__date">2023</p>
+                  </div>
+                </div>
+              </div>
+              <div class="achievement-card__icon">&#128269;</div>
+              <h3 class="achievement-card__title">SEO & Analytics</h3>
+              <p class="achievement-card__description">
+                Expert certification in search engine optimization and web analytics.
+              </p>
+            </div>
+          </div>
+
+          <div class="section__cta">
+            <button class="btn btn--outline" id="achievements-toggle-btn">
+              Show More
+            </button>
+          </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section class="section" id="projects">
+          <div class="section__header">
+            <h2 class="section__title">Selected <span>Projects</span></h2>
+            <p class="section__subtitle">
+              Some examples of the kind of work I can do for you.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal tilt">
+              <div class="project-card__tag">Web App</div>
+              <h3 class="project-card__title">Creative Agency Landing</h3>
+              <p class="project-card__desc">
+                A bold, animated landing page with smooth scroll, parallax
+                sections and responsive layout for a modern creative agency.
+              </p>
+              <div class="project-card__meta">
+                <span>React</span>
+                <span>GSAP style animations</span>
+                <span>Responsive</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#contact" class="btn btn--primary project-action-btn" aria-label="Contact Gaurav for Creative Agency Landing project">
+                  Request This Project
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal tilt">
+              <div class="project-card__tag">Dashboard</div>
+              <h3 class="project-card__title">Analytics Dashboard UI</h3>
+              <p class="project-card__desc">
+                A clean and dark-themed analytics dashboard with cards,
+                interactive charts and real-time style data highlights.
+              </p>
+              <div class="project-card__meta">
+                <span>HTML</span>
+                <span>CSS Grid</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#contact" class="btn btn--primary project-action-btn" aria-label="Contact Gaurav for Analytics Dashboard UI project">
+                  Request This Project
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal tilt">
+              <div class="project-card__tag">Portfolio</div>
+              <h3 class="project-card__title">Personal Portfolio Theme</h3>
+              <p class="project-card__desc">
+                A highly animated, trendy single-page portfolio layout similar
+                to this website, with reusable components and sections.
+              </p>
+              <div class="project-card__meta">
+                <span>Modern UI</span>
+                <span>Micro-interactions</span>
+                <span>Responsive</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#contact" class="btn btn--primary project-action-btn" aria-label="Contact Gaurav for Personal Portfolio Theme project">
+                  Request This Project
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+        <!-- ================= HIRE ME ================= -->
+        <section class="section" id="contact">
+          <div class="section__header">
+            <h2 class="section__title">Hire <span>Me</span></h2>
+            <p class="section__subtitle">
+              Have a project or idea? Send a quick message - I'll reply soon.
+            </p>
+          </div>
+
+          <div class="contact">
+            <div class="contact__details">
+              <div class="contact-card">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+91-8400741446" class="contact-value">
+                  +91-8400741446
+                </a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-label">Email</span>
+                <a href="mailto:gauravraj17062000@gmail.com" class="contact-value">
+                  gauravraj17062000@gmail.com
+                </a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-label">WhatsApp</span>
+                <a href="https://wa.me/918400741446" class="contact-value" target="_blank" rel="noopener noreferrer">
+                  Chat on WhatsApp
+                </a>
+              </div>
+            </div>
+            <form class="contact__form" id="contact-form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="name">Your Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="your@email.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="project">Project Type</label>
+                  <select id="project" name="project" required>
+                    <option value="">Select project type</option>
+                    <option value="website">Website Design / Development</option>
+                    <option value="landing">Landing Page</option>
+                    <option value="dashboard">Dashboard UI</option>
+                    <option value="portfolio">Portfolio Website</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="budget">Budget (INR)</label>
+                  <input
+                    type="text"
+                    id="budget"
+                    name="budget"
+                    placeholder="e.g. 25,000 - 50,000"
+                    inputmode="numeric"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="timeline">Timeline</label>
+                <input
+                  type="text"
+                  id="timeline"
+                  name="timeline"
+                  placeholder="e.g. 2 weeks / 1 month"
+                  autocomplete="off"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="message">Requirement</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Describe your idea or project..."
+                  autocomplete="off"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">
+                Send Message
+              </button>
+
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <!-- ================= FOOTER ================= -->
+      <footer class="footer">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <div class="logo-mark">
+              <img
+                src="logo.png"
+                alt="Gaurav Kumar logo"
+                class="logo-mark__img"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">Gaurav Kumar</span>
+              <span class="logo-tag">Frontend Developer</span>
+            </div>
+            <div class="footer__description">
+              Creating modern, responsive web experiences with passion and precision.
+            </div>
+          </div>
+          
+          <div class="footer__sections">
+            <nav class="footer__nav">
+              <h4 class="footer__heading">Quick Links</h4>
+              <a href="#hero" class="footer__link">Home</a>
+              <a href="#about" class="footer__link">About</a>
+              <a href="#projects" class="footer__link">Projects</a>
+              <a href="#contact" class="footer__link">Contact</a>
+            </nav>
+            
+            <div class="footer__social">
+              <h4 class="footer__heading">Connect With Me</h4>
+              <div class="social-icons">
+                <a href="https://linkedin.com/in/gauravkumar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </a>
+                <a href="https://github.com/gauravkumar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                  </svg>
+                </a>
+                <a href="https://twitter.com/gauravkumar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                  </svg>
+                </a>
+                <a href="https://instagram.com/gauravkumar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1112.324 0 6.162 6.162 0 01-12.324 0zM12 16a4 4 0 110-8 4 4 0 010 8zm4.965-10.405a1.44 1.44 0 112.881.001 1.44 1.44 0 01-2.881-.001z"/>
+                  </svg>
+                </a>
+                <a href="https://youtube.com/@gauravkumar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                  </svg>
+                </a>
+                <a href="https://facebook.com/gauravkumar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="footer__actions">
+            <a href="#top" class="btn btn--outline">
+              Back to Top &#8593;
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__copyright">
+            <span>&#169; <span id="year"></span> Gaurav Kumar. All rights reserved.</span>
+            <span class="footer__divider">&bull;</span>
+            <span>Made with &#10084;&#65039; and lots of &#9749;</span>
+          </div>
+          <div class="footer__meta">
+            <span class="footer__live">
+              Visitor session: <span id="session-duration">00:00</span>
+            </span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
